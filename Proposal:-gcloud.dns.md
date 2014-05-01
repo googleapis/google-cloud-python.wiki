@@ -9,19 +9,15 @@
 
 ### Relationship
 ```
--------------
-|  Project  |
--------------
-      |
-     /|\
------------------              ------------
-|  ManagedZone  |  ---------<  |  Change  |
------------------              ------------
-        |
-       /|\
------------------------
-|  ResourceRecordSet  |
------------------------
+                           _____________
+                           |  Project  |
+                           ‾‾‾‾‾‾|‾‾‾‾‾‾
+                         _______/|\_______
+                         |  ManagedZone  |
+                         ‾‾/‾‾‾‾‾‾‾‾‾‾‾\‾‾
+        _________________/|\___     ___/|\______
+        |  ResourceRecordSet  |     |  Change  |
+        ‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾     ‾‾‾‾‾‾‾‾‾‾‾‾
 ```
 
 ### Classes we should create
@@ -39,6 +35,55 @@
   - Users shouldn't deal with this class and we shouldn't expose it if at all possible.
 
 ## Common tasks
+
+### Establishing a connection
+
+```python
+>>> from gcloud import dns
+>>> connection = dns.get_connection(client_email, private_key_path)
+```
+
+### Referencing a project
+
+#### Given a connection
+
+```python
+>>> project = connection.get_project(project_id)
+```
+
+#### Using a shortcut method
+
+```python
+>>> from gcloud import dns
+>>> project = dns.get_project(project_id, client_email, private_key_path)
+```
+
+### Referencing a zone
+
+#### Given a project
+
+```python
+>>> project = ...
+>>> zone = project.get_zone('example-zone-name')
+```
+
+#### Using a shortcut method
+
+```python
+>>> from gcloud import dns
+>>> zone = dns.get_zone('example-zone-name', project_name, client_email, private_key_path)
+```
+
+#### Questions
+
+1. Can a Zone have multiple DNS names?
+1. Can we get a zone by it's DNS name?
+
+### Creating a zone
+
+```python
+>>> zone = project.create_zone('example-zone-name', 'example.com.')
+```
 
 ### Building a 'record'
 
