@@ -1,11 +1,14 @@
-Functioning:
+# API Support
+
+## Functioning
+
 - Cloud Datastore
 - Cloud Storage
 
-Designing:
+## Designing
 - Cloud DNS
 
-Not started:
+## Not started
 - Compute Engine
 - Cloud SQL
 - Big Query
