@@ -1,1 +1,11 @@
-Welcome to the gcloud-python wiki!
+Functioning:
+- Cloud Datastore
+- Cloud Storage
+
+Designing:
+- Cloud DNS
+
+Not started:
+- Compute Engine
+- Cloud SQL
+- Big Query
