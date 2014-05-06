@@ -36,17 +36,17 @@
 ## Generic operation handling
 
     >>> compute.create_disk('my-disk', size=10)
-    >>> <Operation:...>
+    <Operation:...>
 
 Operation can be awaited for sync
 
     >>> compute.create_disk('my-disk', size=10).wait()
-    >>> <Disk:...>
+    <Disk:...>
 
 Or connect a callback
 
     >>> compute.create_disk('my-disk', size=10).addCallback(print)
-    >>> <Operation:...>
+    <Operation:...>
     >>> # Some time passes, your app can do other things.
     <Disk:...>
 
