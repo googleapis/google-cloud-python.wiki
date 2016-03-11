@@ -2,13 +2,12 @@
 
 ## Functioning
 
-- Cloud Datastore
-- Cloud Storage
+- Google Cloud Datastore
+- Google Cloud Storage
+- Google Cloud Pub/Sub
+- Google BigQuery
+- Google Cloud Resource Manager
 
-## Designing
-- Cloud DNS
+## In progress
 
-## Not started
-- Compute Engine
-- Cloud SQL
-- Big Query
+- Google Cloud Logging
