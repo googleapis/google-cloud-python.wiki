@@ -1,1 +1,1 @@
--
+Welcome to the wiki for `google-cloud-python`.
