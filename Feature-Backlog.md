@@ -1,4 +1,11 @@
+## _This feature backlog has been moved to the Project Tab under Feature Request and should not be updated._
+
+
+
+------------------------------------------------------------------------------------------------------
+
 The following is a digest of large features and enhancements requested through this repo's issue tracker.  Status will be updated periodically with requests following a typical cycle of backlog > planning > in-progress.
+
 
 ### BigQuery
 
