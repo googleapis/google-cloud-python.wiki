@@ -16,3 +16,5 @@ The following is a digest of large features and enhancements requested through t
 ### Storage
    * [data integrity checks for uploads/downloads](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/547)
    * [list subdirectories](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/920)
+   * [Add storage upload dir feature](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/1130)
+   * [Add upload from bytes](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/1885)
