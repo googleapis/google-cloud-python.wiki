@@ -4,8 +4,15 @@ The following is a digest of large features and enhancements requested through t
 
   * [Create a SQLAlchemy Dialect](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3603)
 
+### Datastore
+  * [Support update/insert in save()](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/599)
+
 ### Spanner
 
   * [Implement a DB-API 2.0 Driver](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3022)
       * [Create a SQLAlchemy Dialect for it](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3023)
       * [Create a Django backend for it](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3024)
+
+### Storage
+   * [data integrity checks for uploads/downloads](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/547)
+   * [list subdirectories](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/920)
