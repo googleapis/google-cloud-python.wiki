@@ -1,4 +1,4 @@
-## _This feature backlog has been moved to the Project Tab under Feature Request and should not be updated._
+## _This feature backlog has been moved to [Feature Request](https://github.com/GoogleCloudPlatform/google-cloud-python/projects/5) and should not be updated._
 
 
 
@@ -24,4 +24,4 @@ The following is a digest of large features and enhancements requested through t
    * [data integrity checks for uploads/downloads](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/547)
    * [list subdirectories](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/920)
    * [Add storage upload dir feature](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/1130)
-   * [Add upload from bytes](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/1885)
+   * [Add upload from bytes](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/1885)~~
