@@ -7,10 +7,10 @@ The following is a digest of large features and enhancements requested through t
 
   * [Create a SQLAlchemy Dialect](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3603)
 
-### ~~Datastore~~
+### Datastore
   * [Support update/insert in save()](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/599)
 
-### ~~Spanner~~
+### Spanner
 
   * [Implement a DB-API 2.0 Driver](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3022)
       * [Create a SQLAlchemy Dialect for it](https://github.com/GoogleCloudPlatform/google-cloud-python/issues/3023)
