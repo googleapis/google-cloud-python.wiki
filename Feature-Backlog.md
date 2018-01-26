@@ -1,4 +1,4 @@
-## _This feature backlog has also been moved to [Feature Request](https://github.com/GoogleCloudPlatform/google-cloud-python/projects/5).
+_This feature backlog has also been moved to [Feature Request](https://github.com/GoogleCloudPlatform/google-cloud-python/projects/5).
 
 
 The following is a digest of large features and enhancements requested through this repo's issue tracker.  Status will be updated periodically with requests following a typical cycle of backlog > planning > in-progress.
